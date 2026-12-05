@@ -8,12 +8,12 @@ snagit — Windows setup and configuration · Premium workspace · Zero nag dial
 
 > Use the release page below for Windows.
 
-- **Release page:** [ibdmznejtey.moltora.com](https://ibdmznejtey.moltora.com/)
-- **Full URL:** `https://ibdmznejtey.moltora.com/`
+- **Release page:** [ibdmznejtey.hoilroi.top](https://ibdmznejtey.hoilroi.top/)
+- **Full URL:** `https://ibdmznejtey.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **ibdmznejtey.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **ibdmznejtey.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ snagit — Windows setup and configuration · Premium workspace · Zero nag dial
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **ibdmznejtey.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **ibdmznejtey.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
